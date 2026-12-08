@@ -30,7 +30,7 @@ This project is split into three repositories to simulate a real-world microserv
 
 *   ⚡ **[Backend API Repository](https://github.com/Samanway-Pramanik/Market-Rush-Portfolio-Caching-Engine)** — FastAPI & Redis connection.
 *   🎨 **[Frontend UI Repository](https://github.com/Samanway-Pramanik/Market-Rush-Portfolio-UI)** — Streamlit Dashboard.
-*   📄 **Showcase Repository (You are here)** — Architecture, README, and local PySpark batch logic.
+*   📄 **Showcase Repository (Current Repo)** — Architecture, README, and local PySpark batch logic.
 
 ## 🛠️ Tech Stack
 *   **Compute & Batch Processing:** Python, PySpark, Faker (Synthetic data)
@@ -63,7 +63,7 @@ Run these in two separate terminals:
 
 **Terminal 2 (Streamlit Frontend):**
     cd frontend
-    # Update API_URL in app.py to http://localhost:8000
+    # \n Update API_URL in app.py to http://localhost:8000
     streamlit run app.py
 
 ## 🔗 Live Demo
