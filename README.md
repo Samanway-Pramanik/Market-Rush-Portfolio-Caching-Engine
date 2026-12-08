@@ -63,7 +63,7 @@ Run these in two separate terminals:
 
 **Terminal 2 (Streamlit Frontend):**
     cd frontend
-    # \n Update API_URL in app.py to http://localhost:8000
+    # Update API_URL in app.py to http://localhost:8000 (for running locally)
     streamlit run app.py
 
 ## 🔗 Live Demo
