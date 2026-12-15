@@ -25,6 +25,10 @@ To fix this, we must **decouple the heavy math from the live web server**. We do
                                                       ▼
     [ Streamlit Cloud ] <──(HTTP JSON)───── [ FastAPI on Render ]
 
+<p align="center">
+  <img src="architecture.png" alt="System Architecture" width="800">
+</p>
+
 ## 🗂️ Project Repositories (Polyrepo)
 This project is split into three repositories to simulate a real-world microservice deployment:
 
